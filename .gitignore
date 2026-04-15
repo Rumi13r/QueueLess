@@ -24,5 +24,3 @@ dist-ssr
 *.sw?
 .queueless-92001-firebase-adminsdk-fbsvc-8be095e4e6.json
 .queueless-92001-firebase-adminsdk-fbsvc-8be095e4e6.json*
-serviceAccountKey.json
-serviceAccountKey.json*
